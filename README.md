@@ -23,4 +23,4 @@
   <a href="#" title="LinkedIn">
   <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/alana-lisbinski-064922434/" alt="LinkedIn"/></a>
 
-  <img src="https://img.shields.io/badge/-Portfólio-000000?style=flat-square&labelColor=000000&logo=portfolio&logoColor=white&link=https://alanalisbinski.github.io/alana-lisbinski-fullstack/" alt="portfolio"/></a>
+  <img src="https://img.shields.io/badge/-Portfólio-000000?style=flat-square&labelColor=000000&logo=portfolio&logoColor=white&link=https://alanalisbinski.vercel.app/"/></a>
