@@ -1,20 +1,20 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 <p align="left"> 
-    Olá sou Alana Cristina! Atualmente estudando <strong>Swift</strong>.<br>
-  Eu atuo como desenvolvedora Full-Stack há 4 anos!
+    Hi, I'm Alana Cristina! Currently learning <strong>Swift.</strong>.<br>
+    I work as a Full-Stack Developer with 4 years of experience!</br>
 </p>
 
 <p align="left">
-  🦄 Linguagens: JavaScript, C++, Python
+  🦄 Languages: JavaScript, C++, Python
 </p>
 
 <p align="left">
-  💼 Ferramentas: VsCode
+  💼 tools: Vs Code
 </p>
 
 <p align="left">
-  💌 Entre em contato comigo! 💌
+  💌 Get in touch with me! 💌
 </p>
 
 <p align="left">
