@@ -10,7 +10,7 @@
 </p>
 
 <p align="left">
-  💼 tools: Vs Code
+  💼 tools: VS Code
 </p>
 
 <p align="left">
