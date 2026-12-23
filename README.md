@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="COLE_AQUI_O_LINK_DO_GIF" alt="Asa de anjo pixel art">
+<img src="https://raw.githubusercontent.com/alanalisbinski/alanalisbinski/refs/heads/main/wings.gif" alt="Asa de anjo pixel art">
 
 <br>
 
