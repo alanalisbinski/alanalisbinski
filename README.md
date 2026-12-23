@@ -11,10 +11,7 @@
 
 </div>
 
-```html
-<div align="center">
 
-<pre style="color:#b0e0e6; background-color:#0d1117; padding:20px; border-radius:10px;">
 ┌─────────────────────────────────────────────────────┐
 │                                                     │
 │   [SYSTEM] > INITIALIZING PROFILE...                │
@@ -43,6 +40,5 @@
 │   [SYSTEM] > PROFILE LOADED ✓                       │
 │                                                     │
 └─────────────────────────────────────────────────────┘
-</pre>
 
 </div>
