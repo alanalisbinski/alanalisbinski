@@ -9,9 +9,10 @@
 <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?background=0D1117&color=A78BFA&font=Fira+Code&size=22&duration=3000&pause=1500&center=true&vCenter=true&width=650&height=70&lines=I%27m+Alana+Cristina!;I%27m+a+Full-stack+Developer">
 </picture>
 
-</div>
+```html
+<div align="center">
 
-
+<pre style="color:#b0e0e6; background-color:#0d1117; padding:20px; border-radius:10px;">
 ┌─────────────────────────────────────────────────────┐
 │                                                     │
 │   [SYSTEM] > INITIALIZING PROFILE...                │
@@ -23,7 +24,7 @@
 │   > ABOUT ME                                        │
 │                                                     │
 │   Roteirista • Editora • Programadora               │
-│   Aspirante a estudante de Medicina                 │
+│   Aspirante a estudante de Cybersecurity               │
 │                                                     │
 │   > SKILLS                                          │
 │                                                     │
@@ -35,10 +36,11 @@
 │                                                     │
 │   • Criando histórias e mundos                      │
 │   • Construindo portfólios e sites                  │
-│   • Estudando para Medicina                         │
+│   • Estudando para me tornar Full-Stack│
 │                                                     │
 │   [SYSTEM] > PROFILE LOADED ✓                       │
 │                                                     │
 └─────────────────────────────────────────────────────┘
+</pre>
 
 </div>
