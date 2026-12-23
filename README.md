@@ -12,35 +12,37 @@
 ```html
 <div align="center">
 
-<pre style="color:#b0e0e6; background-color:#0d1117; padding:20px; border-radius:10px;">
-┌─────────────────────────────────────────────────────┐
-│                                                     │
-│   [SYSTEM] > INITIALIZING PROFILE...                │
-│   [USER]   > I'm Alana Cristina                     │
-│   [ROLE]   > Full-stack Developer                   │
-│                                                     │
-│   ──────────────────────────────────────────────   │
-│                                                     │
-│   > ABOUT ME                                        │
-│                                                     │
-│   Roteirista • Editora • Programadora               │
-│   Aspirante a estudante de Cybersecurity               │
-│                                                     │
-│   > SKILLS                                          │
-│                                                     │
-│   HTML    ████████████████████                      │
-│   CSS     ████████████████████                      │
-│   JS      ███████████████░░░░                      │
-│                                                     │
-│   > CURRENTLY                                       │
-│                                                     │
-│   • Criando histórias e mundos                      │
-│   • Construindo portfólios e sites                  │
-│   • Estudando para me tornar Full-Stack│
-│                                                     │
-│   [SYSTEM] > PROFILE LOADED ✓                       │
-│                                                     │
-└─────────────────────────────────────────────────────┘
+<pre style="color:#b0e0e6; background-color:#0d1117; padding:20px; border-radius:10px; font-family:'Courier New', monospace;">
+┌──(alana㉿cristina)-[~]
+└─$ ./start-profile.sh
+
+[*] Initializing system...
+[*] Loading user profile...
+
+alana@cristina:~$ whoami
+Alana Cristina
+
+alana@cristina:~$ cat about-me.txt
+
+      ╔════════════════════════════════════╗
+      ║                                    ║
+      ║      ROTEIRISTA • EDITORA          ║
+      ║      PROGRAMADORA • ASPIRANTE      ║
+      ║                                    ║
+      ║      > Criando histórias e mundos  ║
+      ║      > Construindo portfólios      ║
+      ║      > Estudando para Medicina     ║
+      ║                                    ║
+      ╚════════════════════════════════════╝
+
+alana@cristina:~$ ./skills.sh
+
+HTML    ████████████████████
+CSS     ████████████████████
+JS      ███████████████░░░░
+
+alana@cristina:~$ echo "Profile loaded successfully."
+Profile loaded successfully. ✔
 </pre>
 
 </div>
