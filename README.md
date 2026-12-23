@@ -9,9 +9,6 @@
 <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?background=0D1117&color=A78BFA&font=Fira+Code&size=22&duration=3000&pause=1500&center=true&vCenter=true&width=650&height=70&lines=I%27m+Alana+Cristina!;I%27m+a+Full-stack+Developer">
 </picture>
 
-```html
-<div align="center">
-
 <pre style="color:#b0e0e6; background-color:#0d1117; padding:20px; border-radius:10px; font-family:'Courier New', monospace;">
 ┌──(alana㉿cristina)-[~]
 └─$ ./start-profile.sh
