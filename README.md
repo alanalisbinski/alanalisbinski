@@ -10,3 +10,39 @@
 </picture>
 
 </div>
+
+```html
+<div align="center">
+
+<pre style="color:#b0e0e6; background-color:#0d1117; padding:20px; border-radius:10px;">
+┌─────────────────────────────────────────────────────┐
+│                                                     │
+│   [SYSTEM] > INITIALIZING PROFILE...                │
+│   [USER]   > I'm Alana Cristina                     │
+│   [ROLE]   > Full-stack Developer                   │
+│                                                     │
+│   ──────────────────────────────────────────────   │
+│                                                     │
+│   > ABOUT ME                                        │
+│                                                     │
+│   Roteirista • Editora • Programadora               │
+│   Aspirante a estudante de Medicina                 │
+│                                                     │
+│   > SKILLS                                          │
+│                                                     │
+│   HTML    ████████████████████                      │
+│   CSS     ████████████████████                      │
+│   JS      ███████████████░░░░                      │
+│                                                     │
+│   > CURRENTLY                                       │
+│                                                     │
+│   • Criando histórias e mundos                      │
+│   • Construindo portfólios e sites                  │
+│   • Estudando para Medicina                         │
+│                                                     │
+│   [SYSTEM] > PROFILE LOADED ✓                       │
+│                                                     │
+└─────────────────────────────────────────────────────┘
+</pre>
+
+</div>
